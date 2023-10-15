@@ -11,6 +11,5 @@ Documento: https://github.com/afborda20/proyectoBI2023/blob/main/Informe%20Proye
 
 Vídeo: 
 
-Datos Asignados: https://github.com/afborda20/proyectoBI2023/blob/main/cat_6716.xlsx
+Datos Predecidos: https://github.com/afborda20/proyectoBI2023/blob/main/df_procesado_predecir.csv
 
-Datos Resultado de Predicciones: https://github.com/afborda20/proyectoBI2023/blob/main/Resultado_predicciones.xlsx
