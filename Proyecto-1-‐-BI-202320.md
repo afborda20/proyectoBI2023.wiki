@@ -11,5 +11,5 @@ Documento: https://github.com/afborda20/proyectoBI2023/blob/main/Informe%20Proye
 
 Vídeo: https://www.youtube.com/watch?v=lvNTjxnkmpY
 
-Datos Predecidos: 
+Datos Etiquetados con nuestro modelo: https://github.com/afborda20/proyectoBI2023/blob/main/Resultado_predicciones.csv
 
