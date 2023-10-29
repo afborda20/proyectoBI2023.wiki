@@ -5,7 +5,7 @@ A continuación encontrarán todo el desarrollo que se hizo para lograr los obje
 Para ello, tendremos un documento donde se explica todo lo que se realizó, el código fuente con el pipeline y la aplicación web para el usuario y un vídeo explicativo de los resultados obtenidos.
 
 
-Pipeline Ejecutado/Código fuente: https://github.com/afborda20/proyectoBI2023/blob/main/Proyecto1.ipynb
+Pipeline Ejecutado/Código fuente: https://github.com/afborda20/proyectoBI2023/blob/main/Etapa2/Backend/Proy1_Etapa2.ipynb
 
 Aplicación Web: 
 
