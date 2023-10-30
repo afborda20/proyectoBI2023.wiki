@@ -11,4 +11,4 @@ Aplicación Web: https://github.com/afborda20/proyectoBI2023/tree/main/Etapa2/Fr
 
 Documento: https://github.com/afborda20/proyectoBI2023/blob/main/Etapa2/Informe%20Proyecto%20BI%20-%20Etapa%202.pdf
 
-Vídeo: 
+Vídeo: https://www.youtube.com/watch?v=_9JjrOkVPwY
