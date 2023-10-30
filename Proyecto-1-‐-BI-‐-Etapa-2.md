@@ -7,8 +7,8 @@ Para ello, tendremos un documento donde se explica todo lo que se realizó, el c
 
 Pipeline Ejecutado/Código fuente: https://github.com/afborda20/proyectoBI2023/blob/main/Etapa2/Backend/Proy1_Etapa2.ipynb
 
-Aplicación Web: 
+Aplicación Web: https://github.com/afborda20/proyectoBI2023/tree/main/Etapa2/Frontend/frontend
 
-Documento: https://github.com/afborda20/proyectoBI2023/blob/main/Informe%20Proyecto%20BI.pdf
+Documento: https://github.com/afborda20/proyectoBI2023/blob/main/Etapa2/Informe%20Proyecto%20BI%20-%20Etapa%202.pdf
 
-Vídeo: https://www.youtube.com/watch?v=lvNTjxnkmpY
+Vídeo: 
